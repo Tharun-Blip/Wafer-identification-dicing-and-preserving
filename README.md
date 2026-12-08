@@ -40,32 +40,24 @@ After dicing, samples are handled with suitable tweezers and stored in clean, la
 
 ## Parameter	Observation / information
 
-Wafer manufacturer / grade	
-
-Wafer diameter (mm)	
-
-Wafer thickness (µm)	
-
-Crystal orientation	
-
-Conductivity type (p / n)	
-
-Resistivity (Ω·cm), if available	
-
-Flat / notch observed	
-
-Dicing method studied	
-
-Dicing tape / mounting method	
-
-Die dimensions (mm or µm), if supplied	
-
-Visible defects (chipping / cracks / particles)	
-
-Storage method	
+| Parameter | Observed Value |
+|---|---|
+| Manufacturer / Grade | Silicon – Prime Grade |
+| Wafer Diameter | 100 mm |
+| Wafer Thickness | 525 µm |
+| Crystal Orientation | (100) |
+| Conductivity Type | P-type |
+| Resistivity | 1–10 Ω·cm |
+| Flat / Notch | Single Flat |
+| Dicing Method | Blade Dicing |
+| Dicing Tape | UV-release Adhesive Tape |
+| Die Dimensions | 5 × 5 mm |
+| Visible Defects | Minor Edge Chipping |
+| Storage Method | Labelled Anti-static Die Box |	
 
 ## Output to be attached
-A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.
+
+<img width="1748" height="899" alt="image" src="https://github.com/user-attachments/assets/c58f50bf-9a23-4098-bf88-6dd59a54893f" />
 
 ## Result
 The wafer identification parameters, basic dicing sequence, common dicing defects and appropriate preservation methods were studied and documented.
